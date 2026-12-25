@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bmw-insight"
+version = "0.3.0"
+description = "Independent personal offline diagnostic replay viewer. Not an official BMW product."
+requires-python = ">=3.10"
+readme = "README.md"
+
+[project.scripts]
+bmw-insight = "bmw_insight.__main__:main"
+
+[tool.setuptools]
+packages = ["bmw_insight"]
+
+[tool.setuptools.package-data]
+bmw_insight = ["synthetic.json", "style.css", "bmw-insight.svg"]

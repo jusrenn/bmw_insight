@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="night" x2="0.8" y2="1">
+      <stop stop-color="#204664"/><stop offset="1" stop-color="#081b2d"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="30" fill="url(#night)"/>
+  <path d="M24 50a46 46 0 0 1 80 0" fill="none" stroke="#8bd6ff" stroke-width="10" stroke-linecap="round"/>
+  <path d="M20 78h24l13-26 17 44 11-18h23" fill="none" stroke="#67ffe0" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

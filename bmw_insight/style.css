@@ -1,0 +1,85 @@
+.bmw-insight, .bmw-insight headerbar {
+  background: #101923;
+  color: #eef5fc;
+}
+.bmw-insight headerbar { border-bottom: 1px solid #273543; box-shadow: none; }
+.bmw-insight .brand { font-weight: 800; letter-spacing: 1px; }
+.bmw-insight .content { padding: 18px 26px; }
+.bmw-insight .headline { font-size: 26px; font-weight: 800; letter-spacing: -0.5px; }
+.bmw-insight .support { color: #b7c8da; font-size: 13px; }
+.bmw-insight .metric { font-size: 14px; font-weight: 700; }
+.bmw-insight .tile, .bmw-insight .toolbar-panel, .bmw-insight .info {
+  border-radius: 14px;
+  background: #192634;
+  border: 1px solid #2b3c4d;
+  padding: 15px 18px;
+}
+.bmw-insight .toolbar-panel { padding: 10px 12px; }
+.bmw-insight .info { background: #14202d; border-left: 3px solid #80a8ef; }
+.bmw-insight .number { font-size: 30px; font-weight: 700; font-feature-settings: "tnum"; }
+.bmw-insight .pill { font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 24px; }
+.bmw-insight .observed { color: #69ead4; background: #173c3e; }
+.bmw-insight .candidate { color: #ffda95; background: #443623; }
+.bmw-insight .missing { color: #ffb6ae; background: #4a2d37; }
+.bmw-insight .notice { color: #8ddbd6; font-size: 13px; }
+.bmw-insight .toolbar-panel button {
+  background: #26394d;
+  border-radius: 9px;
+  color: #eef5fc;
+  border: none;
+  box-shadow: none;
+  text-shadow: none;
+  padding: 6px 12px;
+}
+.bmw-insight .toolbar-panel button:hover { background: #314b67; }
+.bmw-insight .toolbar-panel button.primary { color: #0c2628; background: #6bdfcc; font-weight: 700; }
+.bmw-insight .toolbar-panel button.primary:hover { background: #94f4e3; }
+.bmw-insight progressbar trough { background: #304558; border: none; min-height: 5px; min-width: 0; margin: 0; }
+.bmw-insight progressbar progress { background: #65dec9; border: none; min-height: 5px; min-width: 0; margin: 0; }
+.bmw-insight headerbar windowcontrols button { color: #d3e2ef; }
+
+.bmw-insight headerbar stackswitcher button { background: #1b2b3c; color: #d3e2ef; border: none; box-shadow: none; text-shadow: none; }
+.bmw-insight headerbar stackswitcher button:checked { background: #27504f; color: #86f1de; }
+.bmw-insight headerbar stackswitcher button:hover { background: #314b67; }
+
+.bmw-insight headerbar button { color: #d3e2ef; background: #1b2b3c; text-shadow: none; box-shadow: none; border: none; }
+.bmw-insight headerbar button:hover { background: #314b67; }
+.bmw-insight .landing { padding: 46px; border-radius: 22px; background: #192634; border: 1px solid #2b3c4d; }
+.bmw-insight .hero { font-weight: 800; font-size: 46px; letter-spacing: -1px; }
+.bmw-insight .landing button { padding: 20px 28px; background: #294057; color: #f3f6fa; font-weight: 700; font-size: 17px; border-radius: 12px; text-shadow: none; box-shadow: none; border: none; }
+.bmw-insight .landing button:hover { background: #355575; }
+.bmw-insight .landing button.primary { color: #0c2628; background: #6bdfcc; }
+.bmw-insight .landing button.primary:hover { background: #94f4e3; }
+
+.bmw-insight stacksidebar, .bmw-insight stacksidebar list {
+  background: #14202d;
+  border: none;
+  color: #cbd8e6;
+}
+.bmw-insight stacksidebar row {
+  border-radius: 9px;
+  margin: 3px 8px;
+  padding: 8px;
+  font-weight: 600;
+}
+.bmw-insight stacksidebar row:hover { background: #24364a; }
+.bmw-insight stacksidebar row:selected { background: #204645; color: #8ff1dc; }
+.bmw-insight .unknown, .bmw-insight .record-date { font-size: 21px; font-weight: 700; color: #d8dfe8; }
+.bmw-insight .record-date { color: #88e5d6; }
+.bmw-insight button.card-link {
+  border: 1px solid #2b3c4d;
+  padding: 13px 16px;
+  background: #192634;
+  color: #eef5fc;
+  text-shadow: none;
+  border-radius: 12px;
+  box-shadow: none;
+}
+.bmw-insight button.card-link:hover { background: #22374b; border-color: #477484; }
+.bmw-insight expander title { color: #a8c8f6; }
+
+.bmw-insight entry { color: #e3edf7; background: #101923; border: 1px solid #3e5164; }
+.bmw-insight entry placeholder { color: #abbdce; }
+.bmw-insight .tile > button { background: #24504e; color: #a6ffeb; border-radius: 9px; padding: 9px; box-shadow: none; text-shadow: none; border: none; }
+.bmw-insight .tile > button:disabled { background: #2e3b48; color: #a5b7c9; }
+.bmw-insight .tile > button:hover { background: #356563; }
